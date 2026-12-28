@@ -4,11 +4,14 @@ A mobile-first practice tracker and social prototype for drummers. Record self-r
 
 ## Features
 
-- Standard exercise library: single and double strokes, rudiments, hand and foot drills, and hand-foot combinations.
+- Standard library of 20 exercises organized by Beginner, Intermediate and Advanced difficulty, with exercise-type filters.
 - Practice logging: tempo, subdivision, duration, attempt type, technique and notes.
 - Speed calculations in hits per second, including individual limb rates: BPM × hits per beat ÷ 60.
 - Personal records and exercise history, with separate speed-burst and sustained practice views.
 - Local profiles, activity feed, follows, likes and comments.
+- Categorized forum with topics and replies across local demo accounts.
+- Band and project links, plus optional YouTube video embeds in profiles.
+- Web Audio metronome with BPM slider/direct entry, subdivisions (including quarters, eighths and sixteenths), volume control, accented beats, and synchronized sticking or sheet music mode.
 - Responsive desktop and mobile layouts, including phone rotation and touch controls.
 - Export and import practice records as JSON.
 
@@ -25,8 +28,9 @@ Use username **dev** and password **dev**. This is a deliberately public, browse
 - HTML5, CSS media queries, and vanilla JavaScript.
 - Browser local storage for practice records and profiles.
 - Web Crypto PBKDF2 for prototype password hashing.
-- SVG progress charts.
-- No external libraries, analytics, API keys or services required.
+- SVG progress charts and original practice-pattern staff notation.
+- Web Audio scheduling using the browser audio clock and a master gain control.
+- No external libraries, analytics or API keys required. YouTube players load only on request.
 
 The current version is a **front-end prototype**. Accounts, practice records and social activity are stored in each browser; users on different devices cannot yet interact or sync their data. All performance measurements are self-reported. Sample community posts are illustrative, and browser-local sign-in is not secure production authentication. Do not use a real password.
 
